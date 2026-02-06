@@ -1,0 +1,12 @@
+_build/
+deps/
+ebin/
+*.beam
+*.plt
+*.swp
+*~
+.eunit/
+.rebar3/
+rebar.lock
+erl_crash.dump
+*.ez

@@ -1,0 +1,21 @@
+{application, phitodo,
+ [{description, "Phitodo - A task management console application"},
+  {vsn, "0.1.0"},
+  {registered, []},
+  {mod, {phitodo_app, []}},
+  {applications,
+   [kernel,
+    stdlib,
+    crypto,
+    ssl,
+    inets,
+    esqlite,
+    jsx,
+    uuid,
+    tomerl
+   ]},
+  {env,[]},
+  {modules, []},
+  {licenses, ["MIT"]},
+  {links, []}
+ ]}.

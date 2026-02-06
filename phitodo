@@ -1,0 +1,9 @@
+#!/bin/bash
+# Phitodo CLI runner
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+exec erl -pa "$SCRIPT_DIR"/_build/default/lib/*/ebin \
+    -noshell \
+    -s phitodo_cli start \
+    "$@"
